@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Podcast</title>
+</head>
+<body>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Podcast</title>
+</head>
+<body>
+    <!-- Kode video akan dimasukkan di sini -->
+</body>
+</html>
+
+<video width="640" height="360" controls>
+    <source src="Perekaman Layar 2025-08-15 101528.mp4" type="video/mp4">
+    <source src="Perekaman Layar 2025-08-15 101528.ogg" type="video/ogg">
+    <source src="Perekaman Layar 2025-08-15 101528.webm" type="video/webm">
+    Browser Anda tidak mendukung tag video.
+</video>
